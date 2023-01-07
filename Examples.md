@@ -1,4 +1,5 @@
 ### Small Fountain
+![Fountain-Example](https://user-images.githubusercontent.com/59317305/211158864-2283d4f5-266d-4309-8bd6-d115056c2b55.gif)
 
 ```
 '1':
