@@ -157,4 +157,37 @@ Some effects get played for a while. You can set the duration of the effect by c
 The location where the effect should be played. This has to be written in the format `world_name, x, y, z`.
 
 ### FromLocation
-Some effects have 2 locations. This is the first location. The format should be the same as Location.
+Some effects have 2 locations. This is the first location. The format should be the same as[Location](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#location).
+
+### ToLocation
+Some effects have 2 locations. This is the second location. The format should be the same as[Location](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#location).
+
+### Block
+The material used in the effect. A list of materials can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html).
+
+### Particle
+The particle type. [Here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html) is a list of all the particles.
+
+### Color
+When using a colorable particle (REDSTONE, SPELL_MOB and SPELL_MOB_AMBIENT), the color can be set with this parameter. The format should be `red, green, blue`. I suggest using a [color picker](https://g.co/kgs/sUyGN4) for this.
+
+### Amount
+Particle effects can be displayed with a specific amount. Use this parameter to set how much particles should be spawned.
+
+### dX, dY and dZ
+These are the delta values for a particle. Delta specifies the dimensions (in number of blocks) for each dimension of the particle effect, with x y z in the center. Each coordinate specifies the number of blocks from the center that the particles will appear.
+
+### Force
+Sets whether the particles should be forced to the player. If this is enabled, the player will be able to see the particle from much further.
+
+### Velocity
+Sets the velocity of falling blocks. This is used to launch falling blocks in a specific direction. Don't set these values too high (I would say around a maximum of 10).
+
+### Randomizer
+This randomizes the value of the velocity a bit. The higher the randomizer, the more random the velocity. For fountains I suggest putting it from `0.1` to `0.5`.
+
+### Real
+Sets whether the block(s) placed should be real. I suggest putting this to false because it gives less lag on the server when using big amounts and it makes sure that you can't mess up if you enter coordinates wrongly.
+
+### Name
+Used for animatronics and animatronic groups. Set this parameter to the animatronic (group) you would like to play.
