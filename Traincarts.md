@@ -1,0 +1,9 @@
+You are also able to use this plugin with Train Carts, just add the following sign to your track:
+```
+[train]
+playshow
+<category>
+<name>
+```
+The sign has to be powered to work, you can do that with redstone or by putting an '!' before the 'train'.
+![image](https://user-images.githubusercontent.com/59317305/211170165-00dfbebe-e038-4e7d-bca7-a5b545d0718b.png)
