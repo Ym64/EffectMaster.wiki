@@ -142,4 +142,19 @@ _The same as Set Block, but affect a cuboid area from one coordinate to another.
   Delay: 0
 ```
 
-## 
+## Parameters
+
+### Type
+The effect type. The current possibilities are `ACTIVATOR`, `ANIMATRONIC`, `ANIMATRONIC_GROUP`, `FALLING_BLOCK`, `FILL_BLOCK`, `FOUNTAIN`, `PARTICLE`, `PARTICLE_EMITTER`, `PARTICLE_LINE`, `SET_BLOCK` and `ACTIVATOR`.
+
+### Delay
+The amount of ticks the effect has to wait before it gets played. If the delay is for example set to 60, the effect will be displayed 3 seconds after the show started.
+
+### Duration
+Some effects get played for a while. You can set the duration of the effect by changing this parameter. Remember that time is always set in ticks (20 ticks = 1 second).
+
+### Location
+The location where the effect should be played. This has to be written in the format `world_name, x, y, z`.
+
+## FromLocation
+Some effects have 2 locations. This is the first location. The format should be the same as Location.
