@@ -191,3 +191,7 @@ Sets whether the block(s) placed should be real. I suggest putting this to false
 
 ### Name
 Used for animatronics and animatronic groups. Set this parameter to the animatronic (group) you would like to play.
+
+
+## What to do when I get an error?
+If you get an error and your console is being spammed with errors, check the show config if you entered something wrongly. If you can't see anything then please join our [support discord](https://discord.gg/Scv9afJwXp) for help. If you want to get rid of the spam, just restarting your server will fix it. 
