@@ -156,5 +156,5 @@ Some effects get played for a while. You can set the duration of the effect by c
 ### Location
 The location where the effect should be played. This has to be written in the format `world_name, x, y, z`.
 
-## FromLocation
+### FromLocation
 Some effects have 2 locations. This is the first location. The format should be the same as Location.
