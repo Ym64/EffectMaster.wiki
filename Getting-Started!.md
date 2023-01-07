@@ -18,3 +18,5 @@ Remove the `{}` and paste your effect in there. You see that every effect has a 
 
 When you're done, head back to Minecraft and run `/em play <category> <name>` and the show will start!
 **Good job, you just made your first show!**
+
+If you want to add more effects then just add them underneath your last effect. Don't forget to change the ID!
