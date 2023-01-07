@@ -1,0 +1,1 @@
+Help page for the effects
