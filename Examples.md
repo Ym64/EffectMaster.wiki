@@ -1,7 +1,7 @@
 ### Small Fountain
 
-
-```'1':
+```
+'1':
   Type: PARTICLE_EMITTER
   Location: world, 0.5, 150, 0.5
   Particle: ITEM_CRACK
