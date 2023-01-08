@@ -22,4 +22,4 @@ When you're done, head back to Minecraft and run `/em play <category> <name>` an
 If you want to add more effects then just add them underneath your last effect. Don't forget to change the ID!
 ![Scherm­afbeelding 2023-01-07 om 16 23 42](https://user-images.githubusercontent.com/59317305/211158136-ef468945-c0cb-47a7-a6a8-39b8b49f7aeb.png)
 
-If you're still struggling then take a look at
+If you're still struggling then take a look at the [examples](https://github.com/M64DiamondStar/EffectMaster/wiki/Examples)!
