@@ -4,7 +4,7 @@
 ```
 '1':
   Type: PARTICLE_EMITTER
-  Location: world, 0.5, 150, 0.5
+  Location: world, 0.5, 0, 0.5 #Change me!
   Particle: ITEM_CRACK
   Block: BLUE_STAINED_GLASS_PANE
   Amount: 0
@@ -16,7 +16,7 @@
   Delay: 0
 '2':
   Type: PARTICLE_EMITTER
-  Location: world, 0.5, 150, 0.5
+  Location: world, 0.5, 0, 0.5 #Change me!
   Particle: ITEM_CRACK
   Block: BLUE_STAINED_GLASS
   Amount: 0
@@ -28,7 +28,7 @@
   Delay: 0
 '3':
   Type: PARTICLE_EMITTER
-  Location: world, 0.5, 150, 0.5
+  Location: world, 0.5, 0, 0.5 #Change me!
   Particle: ITEM_CRACK
   Block: BLUE_STAINED_GLASS
   Amount: 0
@@ -40,7 +40,7 @@
   Delay: 0
 '4':
   Type: PARTICLE_EMITTER
-  Location: world, 0.5, 150, 0.5
+  Location: world, 0.5, 0, 0.5 #Change me!
   Particle: ITEM_CRACK
   Block: BLUE_STAINED_GLASS
   Amount: 0
@@ -52,7 +52,7 @@
   Delay: 0
 '5':
   Type: PARTICLE_EMITTER
-  Location: world, 0.5, 150, 0.5
+  Location: world, 0.5, 0, 0.5 #Change me!
   Particle: WATER_SPLASH
   Amount: 5
   dX: 0.1
@@ -69,7 +69,7 @@
 ```
 '1':
   Type: FOUNTAIN
-  Location: world, 0.5, 149.5, 0.5
+  Location: world, 0.5, 0.5, 0.5 #Change me!
   Velocity: 0, 1.5, 0
   Block: BLUE_STAINED_GLASS
   Length: 40
@@ -77,7 +77,7 @@
   Delay: 0
 '2':
   Type: PARTICLE_EMITTER
-  Location: world, 0.5, 150, 0.5
+  Location: world, 0.5, 0.5, 0.5 #Change me!
   Particle: CLOUD
   Amount: 50
   dX: 0.4
@@ -85,5 +85,35 @@
   dZ: 0.4
   Force: false
   Length: 40
+  Delay: 0
+```
+
+# Volcano
+![Volcano](https://user-images.githubusercontent.com/59317305/211217475-e34312c4-835b-4ef1-bcf2-d6a519009599.gif)
+
+```
+'1':
+  Type: FOUNTAIN
+  Location: world, 0.5, 0.5, 0.5 #Change me!
+  Velocity: 0, 2, 0
+  Block: RED_STAINED_GLASS
+  Length: 200
+  Randomizer: 2
+  Delay: 0
+'2':
+  Type: FOUNTAIN
+  Location: world, 0.5, 0.5, 0.5 #Change me!
+  Velocity: 0, 2, 0
+  Block: ORANGE_STAINED_GLASS
+  Length: 200
+  Randomizer: 2
+  Delay: 0
+'3':
+  Type: FOUNTAIN
+  Location: world, 0.5, 0.5, 0.5 #Change me!
+  Velocity: 0, 2, 0
+  Block: ORANGE_TERRACOTTA
+  Length: 200
+  Randomizer: 2
   Delay: 0
 ```
