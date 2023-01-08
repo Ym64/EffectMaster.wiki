@@ -3,6 +3,8 @@ Help page for all the commands.
 ## Command
 Everything in the plugin works from the /effectmaster command. You may also use /efma and /em.
 
+The permission for this command is effectmaster.command
+
 ## Sub Commands
 This plugins contains some sub commands to modify and configure the plugin.
 
@@ -11,14 +13,18 @@ This plugins contains some sub commands to modify and configure the plugin.
 
 ### Create Command
 * `/em create <category> <name>` creates a new show in a specific category. This plugin works with categories because it is easier for the user to sort and manage their shows.
+* Permission: `effectmaster.command.create`
 
 ### Delete Command
 * `/em delete <category> <name>` deletes the given show.
+* Permission: `effectmaster.command.delete`
 
 ### Play Command
 * `/em play <category> <name>` plays a show from the start.
 * `/em play <category> <name> from <id>` starts the show from the given effect ID, with that effect included.
 * `/em play <category> <name> only <id>` only plays the given effect. This can be useful while testing effects.
+* Permission: `effectmaster.command.play`
 
 ### Location Command
 * `/em location` gives 4 locations. The first one is the location of your feet. The second one is the same as your feet location, but as a block location. The third one is the location of the top of your head. The fourth one is the location of the block you're looking at, but this one will only appear if you are looking at one.
+* Permission: `effectmaster.command.location`
