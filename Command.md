@@ -4,6 +4,7 @@ Help page for all the commands.
 Everything in the plugin works from the /effectmaster command. You may also use /efma and /em.
 
 **The permission for this command is** `effectmaster.command`
+**The player needs this permission to be able to access the sub commands!**
 
 ## Sub Commands
 This plugins contains some sub commands to modify and configure the plugin.
