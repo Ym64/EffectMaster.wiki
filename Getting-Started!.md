@@ -14,7 +14,7 @@ You will find a file that looks like this:
 
 ![image](https://user-images.githubusercontent.com/59317305/211157866-72061c43-5414-4fd3-902c-c74aa75645e9.png)
 
-Remove the `{}` and paste your effect in there. You see that every effect has a lot of parameters that will have to be set. Fill them in how you would like. The info about each parameter is also [here](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect).
+Remove the `{}` and paste your effect in there. You see that every effect has a lot of parameters that will have to be set. Fill them in how you would like. The info about each parameter is also [here](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#parameters).
 
 When you're done, head back to Minecraft and run `/em play <category> <name>` and the show will start!
 **Good job, you just made your first show!**
