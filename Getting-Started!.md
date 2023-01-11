@@ -1,11 +1,11 @@
 I know y'all don't like reading so I will make it as quick as possible so you can start using this plugin!
 
-### **Must know!**
+# **Must know!**
 At the moment, you can only edit shows via the configuration file of the show.
 
-## Getting started
+# Getting started
 
-### Creating a show
+## Creating a show
 To create your first show, use `/em create <category> <name>`. The category is just the folder that your show will be placed in. This makes it easier for you to manage and sort your shows.
 
 **Now let's add some effects!** You can view the current list of effects [here](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect). Choose the effect you like and copy all the text.
