@@ -32,3 +32,6 @@ This plugins contains some sub commands to modify and configure the plugin.
 
 ### Rename Command
 * `/em rename <category> <name> <new name>` Rename a show within minecraft.
+
+### Editor Command
+* `/em editor <category> <name>` This will open a new editor GUI for the show.
