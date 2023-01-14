@@ -1,37 +1,37 @@
 Help page for all the commands.
 
-## Command
+# Command
 Everything in the plugin works from the /effectmaster command. You may also use /efma and /em.
 
 **The permission for this command is** `effectmaster.command`.
 **The player needs this permission to be able to access the sub commands!**
 
-## Sub Commands
+# Sub Commands
 This plugins contains some sub commands to modify and configure the plugin.
 
-### Help Command
+## Help Command
 * `/em help` shows the list of possible (sub)commands.
 
-### Create Command
+## Create Command
 * `/em create <category> <name>` creates a new show in a specific category. This plugin works with categories because it is easier for the user to sort and manage their shows.
 * Permission: `effectmaster.command.create`
 
-### Delete Command
+## Delete Command
 * `/em delete <category> <name>` deletes the given show.
 * Permission: `effectmaster.command.delete`
 
-### Play Command
+## Play Command
 * `/em play <category> <name>` plays a show from the start.
 * `/em play <category> <name> from <id>` starts the show from the given effect ID, with that effect included.
 * `/em play <category> <name> only <id>` only plays the given effect. This can be useful while testing effects.
 * Permission: `effectmaster.command.play`
 
-### Location Command
+## Location Command
 * `/em location` gives 4 locations. The first one is the location of your feet. The second one is the same as your feet location, but as a block location. The third one is the location of the top of your head. The fourth one is the location of the block you're looking at, but this one will only appear if you are looking at one.
 * Permission: `effectmaster.command.location`
 
-### Rename Command
+## Rename Command
 * `/em rename <category> <name> <new name>` Rename a show within minecraft.
 
-### Editor Command
+## Editor Command
 * `/em editor <category> <name>` This will open a new editor GUI for the show.
