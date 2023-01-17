@@ -51,7 +51,7 @@ The effect should now be added to your show. You can see all the parameters by h
 
 ### Step 4
 Select one of the parameters you would like to change. I am going to change the location first.
-You'll get a message that looks like this:
+You'll get a message that looks like this, which also contains all the information needed:
 
 <img src="https://user-images.githubusercontent.com/59317305/212953535-bd94d0bb-5fbc-4a02-91e3-c518051eef43.png" data-canonical-src="https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png" width="250"/>
 
@@ -59,3 +59,8 @@ You'll get a message that looks like this:
 You will have to edit the parameter by typing the new value in chat. For the location you can use the command `/em location` to get all your locations. Click the location you would like to get and paste it in chat.
 
 ![ezgif-3-020510cc5c](https://user-images.githubusercontent.com/59317305/212954536-4f6693f8-dc9c-4b93-9b6f-3e033ac41b6d.gif)
+
+### Step 6
+When you've edited your effect(s), click `Play` in the effect editor to only play that effect (mostly used for testing), or when you want to play the whole show, click `Back` and then click `Play` in the show editor.
+
+![ezgif-2-9701c56580](https://user-images.githubusercontent.com/59317305/212958411-d4dfe77b-126a-45d1-8b23-44b408b4e2b1.gif)
