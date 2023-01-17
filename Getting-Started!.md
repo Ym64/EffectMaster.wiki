@@ -48,3 +48,14 @@ And choose one of the effects. In this tutorial, I will choose Particle.
 The effect should now be added to your show. You can see all the parameters by hovering over the effect, but as you can see, the parameters aren't set right yet. Click on the effect to start editing it.
 
 <img src="https://user-images.githubusercontent.com/59317305/212952852-6f9aed8a-36bf-44db-8759-4cc713308ccf.png" data-canonical-src="https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png" width="250"/>
+
+### Step 4
+Select one of the parameters you would like to change. I am going to change the location first.
+You'll get a message that looks like this:
+
+<img src="https://user-images.githubusercontent.com/59317305/212953535-bd94d0bb-5fbc-4a02-91e3-c518051eef43.png" data-canonical-src="https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png" width="250"/>
+
+### Step 5
+You will have to edit the parameter by typing the new value in chat. For the location you can use the command `/em location` to get all your locations. Click the location you would like to get and paste it in chat.
+
+![ezgif-3-020510cc5c](https://user-images.githubusercontent.com/59317305/212954536-4f6693f8-dc9c-4b93-9b6f-3e033ac41b6d.gif)
