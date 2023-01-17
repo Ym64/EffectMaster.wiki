@@ -6,6 +6,8 @@ At the moment, you can only edit shows via the configuration file of the show.
 # Getting started
 
 ## Creating a show
+
+### Using config files
 To create your first show, use `/em create <category> <name>`. The category is just the folder that your show will be placed in. This makes it easier for you to manage and sort your shows.
 
 **Now let's add some effects!** You can view the current list of effects [here](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect). Choose the effect you like and copy all the text.
@@ -23,3 +25,7 @@ If you want to add more effects then just add them underneath your last effect. 
 ![Scherm­afbeelding 2023-01-07 om 16 23 42](https://user-images.githubusercontent.com/59317305/211158136-ef468945-c0cb-47a7-a6a8-39b8b49f7aeb.png)
 
 If you're still struggling then take a look at the [examples](https://github.com/M64DiamondStar/EffectMaster/wiki/Examples)!
+
+
+### Using the in-game editor
+Coming Soon!
