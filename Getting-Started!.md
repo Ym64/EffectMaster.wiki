@@ -6,14 +6,20 @@ There are 2 ways to create and edit a show.
 You can choose the one you prefer and get started with it!
 
 ## Using config files
+
+### Step 1
 To create your first show, use `/em create <category> <name>`. The category is just the folder that your show will be placed in. This makes it easier for you to manage and sort your shows.
 
+### Step 2
 **Now let's add some effects!** You can view the current list of effects [here](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect). Choose the effect you like and copy all the text.
+
+### Step 3
 Now head to your server files, go to plugins -> EffectMaster -> shows -> Your Category -> Your Show. 
 You will find a file that looks like this: 
 
 ![image](https://user-images.githubusercontent.com/59317305/211157866-72061c43-5414-4fd3-902c-c74aa75645e9.png)
 
+### Step 4
 Remove the `{}` and paste your effect in there. You see that every effect has a lot of parameters that will have to be set. Fill them in how you would like. The info about each parameter is also [here](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#parameters).
 
 When you're done, head back to Minecraft and run `/em play <category> <name>` and the show will start!
@@ -26,4 +32,6 @@ If you're still struggling then take a look at the [examples](https://github.com
 
 
 ## Using the in-game editor
-Coming Soon!
+### Step 1
+To create your first show, use `/em create <category> <name>`. The category is just the folder that your show will be placed in. This makes it easier for you to manage and sort your shows.
+
