@@ -43,3 +43,7 @@ Open the editor by using `/em editor <category> <name>`. And click `New Effect`:
 <img src="https://user-images.githubusercontent.com/59317305/212951773-eeae592d-4afb-444c-b222-28d63ed9321a.png" data-canonical-src="https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png" width="250"/>
 
 And choose one of the effects. In this tutorial, I will choose Particle.
+
+### Step 3
+The effect should now be added to your show. You can see all the parameters by hovering over the effect, but as you can see, the parameters aren't set right yet. Click on the effect to start editing it.
+<img src="https://user-images.githubusercontent.com/59317305/212952852-6f9aed8a-36bf-44db-8759-4cc713308ccf.png" data-canonical-src="https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png" width="250"/>
