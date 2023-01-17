@@ -41,3 +41,5 @@ To create your first show, use `/em create <category> <name>`. The category is j
 Open the editor by using `/em editor <category> <name>`. And click `New Effect`:
 
 <img src="https://user-images.githubusercontent.com/59317305/212951773-eeae592d-4afb-444c-b222-28d63ed9321a.png" data-canonical-src="https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png" width="250"/>
+
+And choose one of the effects. In this tutorial, I will choose Particle.
