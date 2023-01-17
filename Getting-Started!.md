@@ -22,9 +22,11 @@ You will find a file that looks like this:
 ### Step 4
 Remove the `{}` and paste your effect in there. You see that every effect has a lot of parameters that will have to be set. Fill them in how you would like. The info about each parameter is also [here](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#parameters).
 
+### Step 5
 When you're done, head back to Minecraft and run `/em play <category> <name>` and the show will start!
 **Good job, you just made your first show!**
 
+### Extra
 If you want to add more effects then just add them underneath your last effect. Don't forget to change the ID!
 ![Scherm­afbeelding 2023-01-07 om 16 23 42](https://user-images.githubusercontent.com/59317305/211158136-ef468945-c0cb-47a7-a6a8-39b8b49f7aeb.png)
 
@@ -35,3 +37,6 @@ If you're still struggling then take a look at the [examples](https://github.com
 ### Step 1
 To create your first show, use `/em create <category> <name>`. The category is just the folder that your show will be placed in. This makes it easier for you to manage and sort your shows.
 
+### Step 2
+Open the editor by using `/em editor <category> <name>`. And click `New Effect`:
+![image](https://user-images.githubusercontent.com/59317305/212951773-eeae592d-4afb-444c-b222-28d63ed9321a.png)
