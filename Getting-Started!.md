@@ -2,6 +2,7 @@
 There are 2 ways to create and edit a show. 
 * Writing the effects in the show configuration 
 * Working with the in-game editor menu. 
+
 You can choose the one you prefer and get started with it!
 
 ## Using config files
