@@ -39,4 +39,4 @@ To create your first show, use `/em create <category> <name>`. The category is j
 
 ### Step 2
 Open the editor by using `/em editor <category> <name>`. And click `New Effect`:
-![image](https://user-images.githubusercontent.com/59317305/212951773-eeae592d-4afb-444c-b222-28d63ed9321a.png)
+![image](https://user-images.githubusercontent.com/59317305/212951773-eeae592d-4afb-444c-b222-28d63ed9321a.png | width=100)
