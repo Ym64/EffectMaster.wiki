@@ -64,3 +64,9 @@ You will have to edit the parameter by typing the new value in chat. For the loc
 When you've edited your effect(s), click `Play` in the effect editor to only play that effect (mostly used for testing), or when you want to play the whole show, click `Back` and then click `Play` in the show editor.
 
 ![ezgif-2-9701c56580](https://user-images.githubusercontent.com/59317305/212958411-d4dfe77b-126a-45d1-8b23-44b408b4e2b1.gif)
+
+
+You can also use:
+* `/em play <category> <name>
+* `/em play <category> <name> only <id>
+* `/em play <category> <name> from <id>
