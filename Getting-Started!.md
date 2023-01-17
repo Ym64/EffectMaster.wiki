@@ -67,6 +67,6 @@ When you've edited your effect(s), click `Play` in the effect editor to only pla
 
 
 You can also use:
-* `/em play <category> <name>
-* `/em play <category> <name> only <id>
-* `/em play <category> <name> from <id>
+* `/em play <category> <name>`
+* `/em play <category> <name> only <id>`
+* `/em play <category> <name> from <id>`
