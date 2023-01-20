@@ -93,6 +93,7 @@ _Spawns simple particles for a specific duration._
   dZ: 1
   Force: false
   Length: 20
+  StartUp: 0
   Delay: 0
 ```
 
