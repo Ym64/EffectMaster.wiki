@@ -175,6 +175,9 @@ When using a colorable particle (REDSTONE, SPELL_MOB and SPELL_MOB_AMBIENT), the
 ### Amount
 Particle effects can be displayed with a specific amount. Use this parameter to set how much particles should be spawned.
 
+### StartUp
+Used for Particle Emitter effect. It sets the amount of time it takes for an emitter to display it's full amount of particles. Pretty useful if you're trying to create a smoke machine.
+
 ### dX, dY and dZ
 These are the delta values for a particle. Delta specifies the dimensions (in number of blocks) for each dimension of the particle effect, with x y z in the center. Each coordinate specifies the number of blocks from the center that the particles will appear.
 
