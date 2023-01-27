@@ -17,3 +17,5 @@ show.play()
 show.playFrom(1)
 show.playOnly(1)
 ```
+
+If you have ProtocolLib installed, you can also play shows that will only be visible for certain players.
