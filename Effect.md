@@ -191,7 +191,7 @@ Sets the velocity of falling blocks. This is used to launch falling blocks in a 
 This randomizes the value of the velocity a bit. The higher the randomizer, the more random the velocity. For fountains I suggest putting it from `0.1` to `0.5`.
 
 ### Real
-Sets whether the block(s) placed should be real. I suggest putting this to false because it gives less lag on the server when using big amounts and it makes sure that you can't mess up if you enter coordinates wrongly.
+Sets whether the block(s) placed should be real. I suggest putting this to false because it gives less lag on the server when using big amounts and it makes sure that you can't mess up if you enter coordinates wrongly. You may think "What is meant by 'real'?", well, Minecraft has something called 'packets'. A packet is basically some information that gets sent from your minecraft server, to your minecraft client or your computer and also the other way around. You can also send 'fake packets' to a minecraft client and that's what real means. If it is false then it will only send a packet to the client without the minecraft server ever thinking that a block changed there.
 
 ### Name
 Used for animatronics and animatronic groups. Set this parameter to the animatronic (group) you would like to play.
