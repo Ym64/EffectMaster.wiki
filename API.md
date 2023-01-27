@@ -18,6 +18,6 @@ show.playFrom(1)
 show.playOnly(1)
 ```
 
-If you have ProtocolLib installed, you can also play shows that will only be visible for certain players.
+If you have [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) installed, you can also play shows that will only be visible for certain players.
 
 More information is in the description of each method.
