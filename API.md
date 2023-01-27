@@ -19,3 +19,5 @@ show.playOnly(1)
 ```
 
 If you have ProtocolLib installed, you can also play shows that will only be visible for certain players.
+
+More information is in the description of each method.
