@@ -1,0 +1,1 @@
+At the moment, you can only make per-player shows with our API. Later you'll also be able to start per-player shows with commands and selectors like @p, @a, @r, ...!
