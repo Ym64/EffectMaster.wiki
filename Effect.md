@@ -128,6 +128,7 @@ _Sets a specific block at a specific location. It changes back to the normal blo
   Delay: 0
   # Real: false
 ```
+This effect can't be displayed privately to players if 'Real' is true!
 
 
 ### Fill Block
