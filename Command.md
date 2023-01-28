@@ -26,6 +26,10 @@ This plugins contains some sub commands to modify and configure the plugin.
 * `/em play <category> <name> only <id>` only plays the given effect. This can be useful while testing effects.
 * Permission: `effectmaster.command.play`
 
+## Private Play Command
+* `/em privateplay <category> <name> <selector>` plays a show that's only visible for certain players. Read more about selectors [here](https://minecraft.fandom.com/wiki/Target_selectors).
+* Permission: `effectmaster.command.privateplay`
+
 ## Location Command
 * `/em location` gives 4 locations. The first one is the location of your feet. The second one is the same as your feet location, but as a block location. The third one is the location of the top of your head. The fourth one is the location of the block you're looking at, but this one will only appear if you are looking at one.
 * Permission: `effectmaster.command.location`
