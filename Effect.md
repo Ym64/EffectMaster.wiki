@@ -159,10 +159,10 @@ Some effects get played for a while. You can set the duration of the effect by c
 The location where the effect should be played. This has to be written in the format `world_name, x, y, z`.
 
 ### FromLocation
-Some effects have 2 locations. This is the first location. The format should be the same as[Location](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#location).
+Some effects have 2 locations. This is the first location. The format should be the same as [Location](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#location).
 
 ### ToLocation
-Some effects have 2 locations. This is the second location. The format should be the same as[Location](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#location).
+Some effects have 2 locations. This is the second location. The format should be the same as [Location](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#location).
 
 ### Block
 The material used in the effect. A list of materials can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html).
