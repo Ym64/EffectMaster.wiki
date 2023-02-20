@@ -164,8 +164,9 @@ Some effects have 2 locations. This is the first location. The format should be 
 ### ToLocation
 Some effects have 2 locations. This is the second location. The format should be the same as [Location](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#location).
 
-### Block
+### Block & Material
 The material used in the effect. A list of materials can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html).
+If you're using _Block_ you should only use materials that are blocks!
 
 ### Particle
 The particle type. [Here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html) is a list of all the particles.
