@@ -36,6 +36,7 @@ If you want to add more effects then just add them underneath your last effect. 
 
 If you're still struggling then take a look at the [examples](https://github.com/M64DiamondStar/EffectMaster/wiki/Examples)!
 
+***
 
 ## Using the in-game editor
 ### Step 1
