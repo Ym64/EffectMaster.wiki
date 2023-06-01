@@ -1,4 +1,4 @@
-![Api Banner](https://imgur.com/a/Ot7i2PD)
+![Api Banner](https://imgur.com/a/Ot7i2PD.png)
 
 ***
 
