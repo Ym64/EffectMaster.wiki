@@ -1,3 +1,7 @@
+![Api Banner](https://imgur.com/a/Ot7i2PD)
+
+***
+
 Are you a developer, and would you like to play shows from your own plugins? You can use our API to do this very easily!
 
 To play a show, you can use the following:
