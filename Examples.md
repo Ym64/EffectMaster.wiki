@@ -1,4 +1,4 @@
-![Examples Banner](https://imgur.com/yE9pPKj)
+![Examples Banner](https://imgur.com/yE9pPKj.png)
 
 ***
 
