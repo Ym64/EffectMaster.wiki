@@ -1,3 +1,7 @@
+![Effects Banner](https://imgur.com/IcqkCnL.png)
+
+***
+
 ## Types
 
 ### Activator
