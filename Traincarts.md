@@ -1,3 +1,7 @@
+![Train Carts Banner](https://imgur.com/uuM9EN4.png)
+
+***
+
 You are also able to use this plugin with Train Carts, just add the following sign to your track:
 ```
 [train]
