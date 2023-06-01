@@ -1,3 +1,7 @@
+![Commands Banner](https://imgur.com/N6mmLRe)
+
+***
+
 Help page for all the commands.
 
 # Command
