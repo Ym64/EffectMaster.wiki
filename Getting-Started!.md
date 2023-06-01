@@ -1,3 +1,7 @@
+![Getting Started Banner](https://imgur.com/SamFwIF.png)
+
+***
+
 # Creating a show
 There are 2 ways to create and edit a show. 
 * Writing the effects in the show configuration 
