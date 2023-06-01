@@ -1,0 +1,1 @@
+Download the plugin [here](https://www.spigotmc.org/resources/effectmaster-create-beautiful-shows-in-your-server.107260/)!
