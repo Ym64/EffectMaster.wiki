@@ -1,4 +1,4 @@
-![Commands Banner](https://imgur.com/N6mmLRe)
+![Commands Banner](https://imgur.com/N6mmLRe.png)
 
 ***
 
