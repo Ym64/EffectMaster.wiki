@@ -187,7 +187,7 @@ The material used in the effect. A list of materials can be found [here](https:/
 If you're using _Block_ you should only use materials that are blocks!
 
 ### Replacing
-This parameter is used in the replace fill effect. Only the selected block will be replaced.
+This parameter is used in the replace fill effect. Only the selected [block](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#block--material) will be replaced.
 
 ### Particle
 The particle type. [Here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html) is a list of all the particles.
