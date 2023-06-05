@@ -1,1 +1,1 @@
-Join our [Discord](https://discord.gg/Scv9afJwXp)!
+Good luck creating shows!
