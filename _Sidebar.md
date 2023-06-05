@@ -5,6 +5,10 @@
 * [Private Shows](https://github.com/M64DiamondStar/EffectMaster/wiki/Private-Shows)
 * [Examples](https://github.com/M64DiamondStar/EffectMaster/wiki/Examples)
 
+## Plugin Integrations
+* [Train Carts](https://github.com/M64DiamondStar/EffectMaster/wiki/Traincarts)
+* [Private Shows with ProtocolLib](https://github.com/M64DiamondStar/EffectMaster/wiki/Private-Shows)
+
 ## For Developers
 * [API](https://github.com/M64DiamondStar/EffectMaster/wiki/API)
 
