@@ -1,1 +1,1 @@
-Join our [https://discord.gg/Scv9afJwXp](Discord)!
+Join our [Discord](https://discord.gg/Scv9afJwXp)!
