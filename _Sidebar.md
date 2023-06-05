@@ -1,4 +1,14 @@
 ## Show Creation
-* Getting Started
-* Effects
-* Commands
+> * [Getting Started](https://github.com/M64DiamondStar/EffectMaster/wiki/Getting-Started!)
+> * [Effects](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect)
+> * [Commands](https://github.com/M64DiamondStar/EffectMaster/wiki/Command)
+> * [Private Shows](https://github.com/M64DiamondStar/EffectMaster/wiki/Private-Shows)
+> * [Examples](https://github.com/M64DiamondStar/EffectMaster/wiki/Examples)
+
+## For Developers
+> * [API](https://github.com/M64DiamondStar/EffectMaster/wiki/API)
+
+## Support
+> * [Discord Support](https://discord.gg/Scv9afJwXp)
+> * [Spigot Conversation](https://www.spigotmc.org/conversations/add?to=M64DiamondStar)
+> * [Spigot Discussion](https://www.spigotmc.org/threads/effectmaster-create-beautiful-shows-in-your-server.584880/)
