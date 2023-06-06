@@ -84,7 +84,7 @@ _These will slowly move from one location to another._
 
 
 ### Item Fountain
-_Spawns multiple falling blocks which you can change and randomize the velocity of._
+_Spawns multiple dropped items which you can change and randomize the velocity of._
 
 ```
 '1':
@@ -100,7 +100,7 @@ _Spawns multiple falling blocks which you can change and randomize the velocity 
 
 
 ### Item Fountain Line
-_Spawns multiple falling blocks which you can change and randomize the velocity of._
+_Spawns multiple dropped items which you can change and randomize the velocity of._
 _These will slowly move from one location to another._
 
 ```
