@@ -66,6 +66,57 @@ _Spawns multiple falling blocks which you can change and randomize the velocity 
 ```
 
 
+### Fountain Line
+_Spawns multiple falling blocks which you can change and randomize the velocity of._
+_These will slowly move from one location to another._
+
+```
+'1':
+  Type: FOUNTAIN_LINE
+  FromLocation: world, 0, 0, 0
+  ToLocation: world, 0, 3, 0
+  Velocity: 0, 0, 0
+  Block: BLUE_STAINED_GLASS
+  Randomizer: 0
+  Speed: 1
+  Delay: 0
+```
+
+
+### Item Fountain
+_Spawns multiple falling blocks which you can change and randomize the velocity of._
+
+```
+'1':
+  Type: ITEM_FOUNTAIN
+  Location: world, 0, 0, 0
+  Velocity: 0, 0, 0
+  Material: BLUE_STAINED_GLASS
+  Length: 20
+  Lifetime: 40
+  Randomizer: 0
+  Delay: 0
+```
+
+
+### Item Fountain Line
+_Spawns multiple falling blocks which you can change and randomize the velocity of._
+_These will slowly move from one location to another._
+
+```
+'1':
+  Type: ITEM_FOUNTAIN_LINE
+  FromLocation: world, 0, 0, 0
+  ToLocation: world, 0, 3, 0
+  Velocity: 0, 0, 0
+  Material: BLUE_STAINED_GLASS
+  Lifetime: 40
+  Randomizer: 0
+  Speed: 1
+  Delay: 0
+```
+
+
 ### Particle
 _Spawns simple particles_
 
@@ -136,6 +187,7 @@ This effect can't be displayed privately to players if 'Real' is true!
 
 
 ### Fill Block
+**COMING NEXT UPDATE**
 _The same as Set Block, but affect a cuboid area from one coordinate to another._
 
 ```
