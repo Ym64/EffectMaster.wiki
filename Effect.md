@@ -241,6 +241,15 @@ If you're using _Block_ you should only use materials that are blocks!
 ### Replacing
 This parameter is used in the replace fill effect. Only the selected [block](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#block--material) will be replaced.
 
+### CustomModelData
+Set the CustomModelData of an item. Primarily used for dropped item effects like ItemFountain.
+Read more about it [here](https://mcmodels.net/how-to-tutorials/resource-pack-tutorials/what-is-custommodeldata-2/)!
+
+### BlockData
+Add block data or block states to a block. Used in all effects that display blocks or falling blocks.
+For example if your block is an oak fence gate, you can use [open=true] as BlockData. Or if you have a chain as block you can use [axis=z,waterlogged=true] to rotate it and waterlog it.
+You can read more about BlockStates/BlockData [here](https://minecraft.fandom.com/wiki/Block_states).
+
 ### Particle
 The particle type. [Here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html) is a list of all the particles.
 
