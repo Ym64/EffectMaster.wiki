@@ -47,6 +47,7 @@ _Spawns a falling block which you can change the velocity of._
   Location: world, 0, 0, 0
   Velocity: 0, 0, 0
   Block: STONE
+  BlockData: []
   Delay: 0
 ```
 
@@ -60,6 +61,7 @@ _Spawns multiple falling blocks which you can change and randomize the velocity 
   Location: world, 0, 0, 0
   Velocity: 0, 0, 0
   Block: BLUE_STAINED_GLASS
+  BlockData: []
   Length: 20
   Randomizer: 0
   Delay: 0
@@ -77,6 +79,7 @@ _These will slowly move from one location to another._
   ToLocation: world, 0, 3, 0
   Velocity: 0, 0, 0
   Block: BLUE_STAINED_GLASS
+  BlockData: []
   Randomizer: 0
   Speed: 1
   Delay: 0
@@ -92,6 +95,7 @@ _Spawns multiple dropped items which you can change and randomize the velocity o
   Location: world, 0, 0, 0
   Velocity: 0, 0, 0
   Material: BLUE_STAINED_GLASS
+  CustomModelData: 0
   Length: 20
   Lifetime: 40
   Randomizer: 0
@@ -110,6 +114,7 @@ _These will slowly move from one location to another._
   ToLocation: world, 0, 3, 0
   Velocity: 0, 0, 0
   Material: BLUE_STAINED_GLASS
+  CustomModelData: 0
   Lifetime: 40
   Randomizer: 0
   Speed: 1
@@ -179,6 +184,7 @@ _Sets a specific block at a specific location. It changes back to the normal blo
   Type: SET_BLOCK
   Location: world, 0, 0, 0
   Block: STONE
+  BlockData: []
   Duration: 100
   Delay: 0
   # Real: false
@@ -196,6 +202,7 @@ _The same as Set Block, but affect a cuboid area from one coordinate to another.
   FromLocation: world, 0, 0, 0
   ToLocation: world, 3, 3, 3
   Block: STONE
+  BlockData: []
   Duration: 100
   Delay: 0
 ```
@@ -209,6 +216,7 @@ _The same as Fill Block, but it only chang._
   FromLocation: world, 0, 0, 0
   ToLocation: world, 3, 3, 3
   Block: STONE
+  BlockData: []
   Replacing: COBBLESTONE
   Duration: 100
   Delay: 0
