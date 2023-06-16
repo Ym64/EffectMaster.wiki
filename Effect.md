@@ -421,6 +421,9 @@ Sets whether the block(s) placed should be real. I suggest putting this to false
 ### Name
 Used for animatronics and animatronic groups. Set this parameter to the animatronic (group) you would like to play.
 
+### Command
+The command to be executed. **Do not use a slash**. For example: 'say EffectMaster is cool!'
+
 ### Colors
 A list of colors to use in the effect, at the moment only used for the Firework effect. It follows this format: '#hex1, hex2, hex3, ...`
 So for example: '#5fc97b, #b8c936, #6336c9, #ed1abc'
