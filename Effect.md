@@ -55,7 +55,7 @@
 
 **D**
 * [Delay](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#delay)
-* [Duration](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#duration)
+* [Duration](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#length--duration)
 * [dX](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#dx-dy-and-dz)
 * [dY](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#dx-dy-and-dz)
 * [dZ](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#dx-dy-and-dz)
@@ -68,7 +68,7 @@
 * [From Location](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#fromlocation)
 
 **L**
-* [Length](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#length)
+* [Length](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#length--duration)
 * [Lifetime](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#lifetime)
 * [Location](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#location)
 
