@@ -41,63 +41,63 @@
 # Parameters
 
 **A**
-* [Amount
+* [Amount](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#amount)
 
 **B**
-* [Block
-* [Block Data
+* [Block](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#block--material)
+* [Block Data](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#blockdata)
 
 **C**
-* [Command
-* [Color
-* [Colors
-* [Custom Model Data
+* [Command](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#command)
+* [Color](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#color)
+* [Colors](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#colors)
+* [Custom Model Data](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#custommodeldata)
 
 **D**
-* [Delay
-* [Duration
-* [dX
-* [dY
-* [dZ
+* [Delay](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#delay)
+* [Duration](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#duration)
+* [dX](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#dx-dy-and-dz)
+* [dY](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#dx-dy-and-dz)
+* [dZ](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#dx-dy-and-dz)
 
 **F**
-* [Fade Colors
-* [Firework Shape
-* [Flicker
-* [Force
-* [From Location
+* [Fade Colors](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#fadecolors)
+* [Firework Shape](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#fireworkshape)
+* [Flicker](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#flicker)
+* [Force](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#force)
+* [From Location](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#fromlocation)
 
 **L**
-* [Length
-* [Lifetime
-* [Location
+* [Length](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#length)
+* [Lifetime](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#lifetime)
+* [Location](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#location)
 
 **M**
-* [Material
+* [Material](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#block--material)
 
 **N**
-* [Name
+* [Name](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#name)
 
 **P**
-* [Particle
-* [Power
+* [Particle](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#particle-1)
+* [Power](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#power)
 
 **R**
-* [Randomizer
-* [Real
-* [Replacing
+* [Randomizer](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#randomizer)
+* [Real](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#real)
+* [Replacing](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#replacing)
 
 **S**
-* [Shot At Angle
-* [Speed
-* [Start Up
+* [Shot At Angle](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#shotatangle)
+* [Speed](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#speed)
+* [Start Up](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#startup)
 
 **T**
-* [To Location
-* [Trail
+* [To Location](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#tolocation)
+* [Trail](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#trail)
 
 **V**
-* [Velocity
+* [Velocity](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#velocity)
 
 
 
