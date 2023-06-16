@@ -5,34 +5,34 @@
 ## Types
 
 **A**
-* Activator
-* Animatronic
-* Animatronic Group
+* [Activator](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#activator)
+* [Animatronic](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#animatronic)
+* [Animatronic Group](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#animatronic-group)
 
 **C**
-* Console Command
+* [Console Command](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#console-command)
 
 **F**
-* Falling Block
-* Fill Block
-* Firework
-* Fountain
-* Fountain Line
+* [Falling Block](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#falling-block)
+* [Fill Block](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#fill-block)
+* [Firework](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#firework)
+* [Fountain](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#fountain)
+* [Fountain Line](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#fountain-line)
 
 **I**
-* Item Fountain
-* Item Fountain Line
+* [Item Fountain](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#item-fountain)
+* [Item Fountain Line](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#item-fountain-line)
 
 **P**
-* Particle
-* Particle Emitter
-* Particle Line
+* [Particle](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#particle)
+* [Particle Emitter](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#particle-emitter)
+* [Particle Line](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#particle-line)
 
 **R**
-* Replace Fill
+* [Replace Fill](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#replace-fill)
 
 **S**
-* Setblock
+* [Setblock](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#set-block)
 
 
 ### Activator
