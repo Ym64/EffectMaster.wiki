@@ -223,6 +223,25 @@ _The same as Fill Block, but it only chang._
   Delay: 0
 ```
 
+### Firework
+_Summon a highly configurable firework rocket._
+
+```
+'1':
+  Type: FIREWORK
+  Location: world, 0, 0, 0
+  Velocity: 0, 0, 0
+  Colors: '#ffffff, #000000'
+  FadeColors: ' '
+  Power: 2
+  FireworkShape: BALL
+  Shape: BALL
+  ShotAtAngle: false
+  Flicker: false
+  Trail: false
+  Delay: 0
+```
+
 ## Parameters
 
 ### Type
