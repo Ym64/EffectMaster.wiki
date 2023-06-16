@@ -366,6 +366,9 @@ The amount of ticks the effect has to wait before it gets played. If the delay i
 ### Length & Duration
 Some effects get played for a while. You can set the duration of the effect by changing this parameter. Remember that time is always set in ticks (20 ticks = 1 second).
 
+### Lifetime
+For how long something has to stay visible. Used in the Item Fountain and other item effects. This is the time in ticks before the item disappears.
+
 ### Location
 The location where the effect should be played. This has to be written in the format `world_name, x, y, z`.
 
