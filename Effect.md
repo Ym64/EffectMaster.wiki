@@ -273,6 +273,16 @@ _Summon a highly configurable firework rocket._
   Delay: 0
 ```
 
+### Console Command
+_Send a command via the console._
+
+```
+'1':
+  Type: REPLACE_FILL
+  Command: 'say EffectMaster is cool!'
+  Delay: 0
+```
+
 ## Parameters
 
 ### Type
