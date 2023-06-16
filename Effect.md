@@ -2,7 +2,7 @@
 
 ***
 
-## Types
+# Types
 
 **A**
 * [Activator](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#activator)
@@ -113,6 +113,11 @@ _Spawns a redstone torch for the given amount of time on a specific location._
   Delay: 0
 ```
 
+
+***
+
+
+# Types
 
 ### Animatronic
 _Plays the given animatronic (requires [Animatronics](https://www.spigotmc.org/resources/animatronics-animate-armorstands-1-8-1-19-3.36518/))_
@@ -416,6 +421,27 @@ Sets whether the block(s) placed should be real. I suggest putting this to false
 ### Name
 Used for animatronics and animatronic groups. Set this parameter to the animatronic (group) you would like to play.
 
+### Colors
+A list of colors to use in the effect, at the moment only used for the Firework effect. It follows this format: '#hex1, hex2, hex3, ...`
+So for example: '#5fc97b, #b8c936, #6336c9, #ed1abc'
+
+### FadeColors
+A list of fade colors to use in the effect, at the moment only used for the Firework effect. It follows the same format as the [Colors](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#colors) parameter.
+
+### FireworkShape
+The shape the firework takes for the Firework effect. The possible options are BALL, BALL_LARGE, BURST, CREEPER and STAR. You can view the effects [here](https://minecraft.fandom.com/wiki/Firework_Star#Effects).
+
+### ShotAtAngle
+If set to true, it will make the firework rocket fly in a straight line, like when you shoot it with a dispenser or crossbow. You need to edit the Velocity to set the fly direction or else it won't move.
+
+### Flicker
+Add flicker to the Firework effect.
+
+### Trail
+Add trail to the Firework effect.
+
+### Power
+Set the power of an effect. Currently only used for the Firework Effect. How higher the value how longer it will take before the firework explodes.
 
 ## What to do when I get an error?
 If you get an error and your console is being spammed with errors, check the show config if you entered something wrongly. If you can't see anything then please join our [support discord](https://discord.gg/Scv9afJwXp) for help. If you want to get rid of the spam, just restarting your server will fix it. 
