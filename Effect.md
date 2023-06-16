@@ -35,6 +35,73 @@
 * [Setblock](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#set-block)
 
 
+***
+
+
+# Parameters
+
+**A**
+* [Amount
+
+**B**
+* [Block
+* [Block Data
+
+**C**
+* [Command
+* [Color
+* [Colors
+* [Custom Model Data
+
+**D**
+* [Delay
+* [Duration
+* [dX
+* [dY
+* [dZ
+
+**F**
+* [Fade Colors
+* [Firework Shape
+* [Flicker
+* [Force
+* [From Location
+
+**L**
+* [Length
+* [Lifetime
+* [Location
+
+**M**
+* [Material
+
+**N**
+* [Name
+
+**P**
+* [Particle
+* [Power
+
+**R**
+* [Randomizer
+* [Real
+* [Replacing
+
+**S**
+* [Shot At Angle
+* [Speed
+* [Start Up
+
+**T**
+* [To Location
+* [Trail
+
+**V**
+* [Velocity
+
+
+
+
 ### Activator
 _Spawns a redstone torch for the given amount of time on a specific location._
 
