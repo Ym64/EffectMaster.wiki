@@ -363,7 +363,7 @@ The effect type. The current possibilities are `ACTIVATOR`, `ANIMATRONIC`, `ANIM
 ### Delay
 The amount of ticks the effect has to wait before it gets played. If the delay is for example set to 60, the effect will be displayed 3 seconds after the show started.
 
-### Length
+### Length & Duration
 Some effects get played for a while. You can set the duration of the effect by changing this parameter. Remember that time is always set in ticks (20 ticks = 1 second).
 
 ### Location
