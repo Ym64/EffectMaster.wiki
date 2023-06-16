@@ -10,5 +10,3 @@ Download the plugin [here](https://www.spigotmc.org/resources/effectmaster-creat
 
 
 ***
-
-![Spigot Page](https://imgur.com/0bT3U6E.png)
