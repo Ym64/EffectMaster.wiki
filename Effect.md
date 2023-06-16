@@ -4,6 +4,37 @@
 
 ## Types
 
+**A**
+* Activator
+* Animatronic
+* Animatronic Group
+
+**C**
+* Console Command
+
+**F**
+* Falling Block
+* Fill Block
+* Firework
+* Fountain
+* Fountain Line
+
+**I**
+* Item Fountain
+* Item Fountain Line
+
+**P**
+* Particle
+* Particle Emitter
+* Particle Line
+
+**R**
+* Replace Fill
+
+**S**
+* Setblock
+
+
 ### Activator
 _Spawns a redstone torch for the given amount of time on a specific location._
 
