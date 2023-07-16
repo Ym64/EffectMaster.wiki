@@ -125,6 +125,8 @@ _Spawns a redstone torch for the given amount of time on a specific location._
 
 ### Animatronic
 _Plays the given animatronic (requires [Animatronics](https://www.spigotmc.org/resources/animatronics-animate-armorstands-1-8-1-19-3.36518/))_
+<details>
+<summary>YML Preset</summary>
 
 ```
 '1':
@@ -133,9 +135,13 @@ _Plays the given animatronic (requires [Animatronics](https://www.spigotmc.org/r
   Delay: 0
 ```
 
+</details>
+
 
 ### Animatronic Group
 _Basically the same as animatronic, but this plays a group_
+<details>
+<summary>YML Preset</summary>
 
 ```
 '1':
@@ -144,9 +150,13 @@ _Basically the same as animatronic, but this plays a group_
   Delay: 0
 ```
 
+</details>
+
 
 ### Falling Block
 _Spawns a falling block which you can change the velocity of._
+<details>
+<summary>YML Preset</summary>
 
 ```
 '1':
@@ -158,10 +168,14 @@ _Spawns a falling block which you can change the velocity of._
   Delay: 0
 ```
 
+</details>
+
 
 ### Fountain
 _Spawns multiple falling blocks which you can change and randomize the velocity of._
 _Extra note for the velocity: 1 doesn't mean 1 block, so don't use high values before you shoot blocks into space._
+<details>
+<summary>YML Preset</summary>
 
 ```
 '1':
@@ -175,10 +189,14 @@ _Extra note for the velocity: 1 doesn't mean 1 block, so don't use high values b
   Delay: 0
 ```
 
+</details>
+
 
 ### Fountain Line
 _Spawns multiple falling blocks which you can change and randomize the velocity of._
 _These will slowly move from one location to another._
+<details>
+<summary>YML Preset</summary>
 
 ```
 '1':
@@ -193,9 +211,13 @@ _These will slowly move from one location to another._
   Delay: 0
 ```
 
+</details>
+
 
 ### Item Fountain
 _Spawns multiple dropped items which you can change and randomize the velocity of._
+<details>
+<summary>YML Preset</summary>
 
 ```
 '1':
@@ -210,10 +232,14 @@ _Spawns multiple dropped items which you can change and randomize the velocity o
   Delay: 0
 ```
 
+</details>
+
 
 ### Item Fountain Line
 _Spawns multiple dropped items which you can change and randomize the velocity of._
 _These will slowly move from one location to another._
+<details>
+<summary>YML Preset</summary>
 
 ```
 '1':
@@ -229,9 +255,13 @@ _These will slowly move from one location to another._
   Delay: 0
 ```
 
+</details>
+
 
 ### Particle
 _Spawns simple particles_
+<details>
+<summary>YML Preset</summary>
 
 ```
 '1':
@@ -246,9 +276,13 @@ _Spawns simple particles_
   Delay: 0
 ```
 
+</details>
+
 
 ### Particle Emitter
 _Spawns simple particles for a specific duration._
+<details>
+<summary>YML Preset</summary>
 
 ```
 '1':
@@ -265,9 +299,13 @@ _Spawns simple particles for a specific duration._
   Delay: 0
 ```
 
+</details>
+
 
 ### Particle Line
 _Makes a line of particles that goes from one position to another with a specific speed._
+<details>
+<summary>YML Preset</summary>
 
 ```
 '1':
@@ -284,8 +322,12 @@ _Makes a line of particles that goes from one position to another with a specifi
   Delay: 0
 ```
 
+</details>
+
 ### Set Block
 _Sets a specific block at a specific location. It changes back to the normal block after some time_
+<details>
+<summary>YML Preset</summary>
 
 ```
 '1':
@@ -297,12 +339,17 @@ _Sets a specific block at a specific location. It changes back to the normal blo
   Delay: 0
   # Real: false
 ```
+
+</details>
+
 This effect can't be displayed privately to players if 'Real' is true!
 
 
 ### Fill Block
 **COMING NEXT UPDATE**
 _The same as Set Block, but affect a cuboid area from one coordinate to another._
+<details>
+<summary>YML Preset</summary>
 
 ```
 '1':
@@ -315,8 +362,12 @@ _The same as Set Block, but affect a cuboid area from one coordinate to another.
   Delay: 0
 ```
 
+</details>
+
 ### Replace fill
 _The same as Fill Block, but it only chang._
+<details>
+<summary>YML Preset</summary>
 
 ```
 '1':
@@ -330,8 +381,12 @@ _The same as Fill Block, but it only chang._
   Delay: 0
 ```
 
+</details>
+
 ### Firework
 _Summon a highly configurable firework rocket._
+<details>
+<summary>YML Preset</summary>
 
 ```
 '1':
@@ -349,8 +404,12 @@ _Summon a highly configurable firework rocket._
   Delay: 0
 ```
 
+</details>
+
 ### Console Command
 _Send a command via the console._
+<details>
+<summary>YML Preset</summary>
 
 ```
 '1':
@@ -358,6 +417,8 @@ _Send a command via the console._
   Command: 'say EffectMaster is cool!'
   Delay: 0
 ```
+
+</details>
 
 ## Parameters
 
