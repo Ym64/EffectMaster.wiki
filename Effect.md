@@ -128,7 +128,7 @@ _Plays the given animatronic (requires [Animatronics](https://www.spigotmc.org/r
 <details>
 <summary>YML Preset</summary>
 
-```
+```YAML
 '1':
   Type: ANIMATRONIC
   Name: anima
