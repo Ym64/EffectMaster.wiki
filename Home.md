@@ -57,7 +57,9 @@ With EffectMaster, the possibilities are virtually endless. Imagine being able t
 ![Videos Banner](https://imgur.com/TXxYuS4.png)
 
 ## Visual Effects Showcase
-https://youtu.be/S8sqNQKWcic
+<div align="center">
+  <a href="https://youtu.be/S8sqNQKWcic"><img src="https://img.youtube.com/vi/S8sqNQKWcic/0.jpg" alt="Visual Effects Showcase"></a>
+</div>
 
 ## Dutch Tutorial by TheBelgiumGames
 https://youtu.be/S8sqNQKWcic
