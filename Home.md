@@ -46,4 +46,5 @@ With EffectMaster, the possibilities are virtually endless. Imagine being able t
 
 > Check the [wiki](https://github.com/M64DiamondStar/EffectMaster/wiki) for more
 > info!
+> 
 > Leave suggestions in the [discord](https://discord.com/invite/Scv9afJwXp)!
