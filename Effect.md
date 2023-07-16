@@ -107,7 +107,7 @@ _Spawns a redstone torch for the given amount of time on a specific location._
 <details>
 <summary>YML Preset</summary>
 
-```
+```YAML
 '1':
   Type: ACTIVATOR
   Location: world, 0, 0, 0
@@ -143,7 +143,7 @@ _Basically the same as animatronic, but this plays a group_
 <details>
 <summary>YML Preset</summary>
 
-```
+```YAML
 '1':
   Type: ANIMATRONIC_GROUP
   Name: anima
@@ -158,7 +158,7 @@ _Spawns a falling block which you can change the velocity of._
 <details>
 <summary>YML Preset</summary>
 
-```
+```YAML
 '1':
   Type: FALLING_BLOCK
   Location: world, 0, 0, 0
@@ -177,7 +177,7 @@ _Extra note for the velocity: 1 doesn't mean 1 block, so don't use high values b
 <details>
 <summary>YML Preset</summary>
 
-```
+```YAML
 '1':
   Type: FOUNTAIN
   Location: world, 0, 0, 0
@@ -198,7 +198,7 @@ _These will slowly move from one location to another._
 <details>
 <summary>YML Preset</summary>
 
-```
+```YAML
 '1':
   Type: FOUNTAIN_LINE
   FromLocation: world, 0, 0, 0
@@ -219,7 +219,7 @@ _Spawns multiple dropped items which you can change and randomize the velocity o
 <details>
 <summary>YML Preset</summary>
 
-```
+```YAML
 '1':
   Type: ITEM_FOUNTAIN
   Location: world, 0, 0, 0
@@ -241,7 +241,7 @@ _These will slowly move from one location to another._
 <details>
 <summary>YML Preset</summary>
 
-```
+```YAML
 '1':
   Type: ITEM_FOUNTAIN_LINE
   FromLocation: world, 0, 0, 0
@@ -263,7 +263,7 @@ _Spawns simple particles_
 <details>
 <summary>YML Preset</summary>
 
-```
+```YAML
 '1':
   Type: PARTICLE
   Location: world, 0, 0, 0
@@ -284,7 +284,7 @@ _Spawns simple particles for a specific duration._
 <details>
 <summary>YML Preset</summary>
 
-```
+```YAML
 '1':
   Type: PARTICLE_EMITTER
   Location: world, 0, 0, 0
@@ -307,7 +307,7 @@ _Makes a line of particles that goes from one position to another with a specifi
 <details>
 <summary>YML Preset</summary>
 
-```
+```YAML
 '1':
   Type: PARTICLE_LINE
   FromLocation: world, 0, 0, 0
@@ -329,7 +329,7 @@ _Sets a specific block at a specific location. It changes back to the normal blo
 <details>
 <summary>YML Preset</summary>
 
-```
+```YAML
 '1':
   Type: SET_BLOCK
   Location: world, 0, 0, 0
@@ -351,7 +351,7 @@ _The same as Set Block, but affect a cuboid area from one coordinate to another.
 <details>
 <summary>YML Preset</summary>
 
-```
+```YAML
 '1':
   Type: FILL_BLOCK
   FromLocation: world, 0, 0, 0
@@ -369,7 +369,7 @@ _The same as Fill Block, but it only chang._
 <details>
 <summary>YML Preset</summary>
 
-```
+```YAML
 '1':
   Type: REPLACE_FILL
   FromLocation: world, 0, 0, 0
@@ -388,7 +388,7 @@ _Summon a highly configurable firework rocket._
 <details>
 <summary>YML Preset</summary>
 
-```
+```YAML
 '1':
   Type: FIREWORK
   Location: world, 0, 0, 0
@@ -411,7 +411,7 @@ _Send a command via the console._
 <details>
 <summary>YML Preset</summary>
 
-```
+```YAML
 '1':
   Type: REPLACE_FILL
   Command: 'say EffectMaster is cool!'
