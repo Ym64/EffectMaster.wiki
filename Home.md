@@ -12,6 +12,8 @@ Download the plugin [here](https://www.spigotmc.org/resources/effectmaster-creat
 ***
 ![EffectMaster Banner](https://i.imgur.com/plbpFi4.png)
 
+***
+
 ## Pure Magic
 With EffectMaster, the possibilities are virtually endless. Imagine being able to seamlessly generate captivating particle displays, enchanting fountains, and even lifelike animatronics to enhance your server's atmosphere. Whether you're looking to add a touch of magic to a hub, create immersive event experiences, or simply surprise and delight your players, EffectMaster is your ultimate solution.
 
@@ -43,6 +45,8 @@ With EffectMaster, the possibilities are virtually endless. Imagine being able t
   * Coming Soon
   * Particle Fountain Effect
   * Playat Command
+
+***
 
 > Check the [wiki](https://github.com/M64DiamondStar/EffectMaster/wiki) for more
 > info!
