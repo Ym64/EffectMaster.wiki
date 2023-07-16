@@ -10,3 +10,6 @@ Download the plugin [here](https://www.spigotmc.org/resources/effectmaster-creat
 
 
 ***
+
+# **EffectMaster**
+## **Create Extraordinary Server Visuals**
