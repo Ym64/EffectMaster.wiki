@@ -10,6 +10,41 @@ Download the plugin [here](https://www.spigotmc.org/resources/effectmaster-creat
 
 
 ***
+![EffectMaster Banner](https://i.imgur.com/plbpFi4.png)
 
-# **EffectMaster**
-## **Create Extraordinary Server Visuals**
+## Pure Magic
+With EffectMaster, the possibilities are virtually endless. Imagine being able to seamlessly generate captivating particle displays, enchanting fountains, and even lifelike animatronics to enhance your server's atmosphere. Whether you're looking to add a touch of magic to a hub, create immersive event experiences, or simply surprise and delight your players, EffectMaster is your ultimate solution.
+
+
+***
+
+## Features
+Animatronics Support
+TrainCarts Support
+Private Shows
+Highly configurable
+In-Game editor or via config
+Tons of effects
+Activator
+Animatronic
+Animatronic Group
+Falling Block
+Fountain
+Fountain Line
+Item Fountain
+Item Fountain Line
+Firework
+Particle
+Particle Emitter
+Particle Line
+Set Block
+Fill Block
+Replace Fill
+Coming Soon
+Particle Fountain Effect
+Playat Command
+
+> Check the [wiki](https://github.com/M64DiamondStar/EffectMaster/wiki) for more
+> info!
+
+> Leave suggestions in the [discord](https://discord.com/invite/Scv9afJwXp)!
