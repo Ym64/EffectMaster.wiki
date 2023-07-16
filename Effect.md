@@ -208,6 +208,7 @@ _These will slowly move from one location to another._
   BlockData: []
   Randomizer: 0
   Speed: 1
+  Frequency: 5
   Delay: 0
 ```
 
@@ -252,6 +253,7 @@ _These will slowly move from one location to another._
   Lifetime: 40
   Randomizer: 0
   Speed: 1
+  Frequency: 5
   Delay: 0
 ```
 
@@ -315,6 +317,7 @@ _Makes a line of particles that goes from one position to another with a specifi
   Particle: SMOKE_NORMAL
   Amount: 1
   Speed: 1
+  Frequency: 5
   dX: 0
   dY: 0
   dZ: 0
