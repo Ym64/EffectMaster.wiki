@@ -106,6 +106,7 @@
 _Spawns a redstone torch for the given amount of time on a specific location._
 <details>
 <summary>YML Preset</summary>
+
 ```
 '1':
   Type: ACTIVATOR
@@ -113,6 +114,7 @@ _Spawns a redstone torch for the given amount of time on a specific location._
   Duration: 5
   Delay: 0
 ```
+
 </details>
 
 
