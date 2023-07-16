@@ -41,12 +41,16 @@ This plugins contains some sub commands to modify and configure the plugin.
 ## Rename Command
 * `/em rename <category> <name> <new name>` Rename a show within minecraft.
 Renaming the files in the server panel is easier though.
+* Permission: `effectmaster.command.rename`
 
 ## Editor Command
 * `/em editor <category> <name>` This will open a new editor GUI for the show.
+* Permission: `effectmaster.command.editor`
 
 ## Cancel Command
 * `/em cancel` This will cancel the editing session of an effect. You can also type `cancel` in chat but some mods/plugins may prevent you from using the chat, so you can use this command as an alternative.
+* Permission: `effectmaster.command.cancel`
 
-## Editor Command
-* `/em editor <category> <name>` This will enter the value of the parameter you are editing that you will normally type in chat. Some mods/plugins may prevent you from using the chat, so you can use this command as an alternative.
+## Enter Command
+* `/em enter <value>` This will enter the value of the parameter you are editing that you will normally type in chat. Some mods/plugins may prevent you from using the chat, so you can use this command as an alternative.
+* Permission: `effectmaster.command.enter`
