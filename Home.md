@@ -51,3 +51,13 @@ With EffectMaster, the possibilities are virtually endless. Imagine being able t
 > info!
 > 
 > Leave suggestions in the [discord](https://discord.com/invite/Scv9afJwXp)!
+
+***
+
+![Videos Banner](https://imgur.com/TXxYuS4.png)
+
+## Visual Effects Showcase
+https://youtu.be/S8sqNQKWcic
+
+## Dutch Tutorial by TheBelgiumGames
+https://youtu.be/S8sqNQKWcic
