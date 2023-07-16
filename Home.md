@@ -25,24 +25,24 @@ With EffectMaster, the possibilities are virtually endless. Imagine being able t
 * Highly configurable
 * In-Game editor or via config
 * Tons of effects
- * Activator
- * Animatronic
- * Animatronic Group
- * Falling Block
- * Fountain
- * Fountain Line
- * Item Fountain
- * Item Fountain Line
- * Firework
- * Particle
- * Particle Emitter
- * Particle Line
- * Set Block
- * Fill Block
- * Replace Fill
- * Coming Soon
- * Particle Fountain Effect
- * Playat Command
+  * Activator
+  * Animatronic
+  * Animatronic Group
+  * Falling Block
+  * Fountain
+  * Fountain Line
+  * Item Fountain
+  * Item Fountain Line
+  * Firework
+  * Particle
+  * Particle Emitter
+  * Particle Line
+  * Set Block
+  * Fill Block
+  * Replace Fill
+  * Coming Soon
+  * Particle Fountain Effect
+  * Playat Command
 
 > Check the [wiki](https://github.com/M64DiamondStar/EffectMaster/wiki) for more
 > info!
