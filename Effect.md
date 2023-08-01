@@ -212,6 +212,27 @@ _These will slowly move from one location to another._
   Delay: 0
 ```
 
+### Fountain Path
+_Spawns multiple falling blocks which you can change and randomize the velocity of._
+_These will move over a path which you can change the speed of._
+_You can also enable the Smooth parameter to let it make smooth curves._
+<details>
+<summary>YML Preset</summary>
+
+```YAML
+'1':
+  Type: FOUNTAIN_LINE
+  Path: world, 0, 0, 0; world, 3, 3, 3
+  Velocity: 0, 0, 0
+  Block: BLUE_STAINED_GLASS
+  BlockData: []
+  Randomizer: 0
+  Speed: 1
+  Frequency: 5
+  Smooth: true
+  Delay: 0
+```
+
 </details>
 
 
