@@ -18,15 +18,18 @@
 * [Firework](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#firework)
 * [Fountain](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#fountain)
 * [Fountain Line](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#fountain-line)
+* [Fountain Path](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#fountain-path)
 
 **I**
 * [Item Fountain](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#item-fountain)
 * [Item Fountain Line](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#item-fountain-line)
+* [Item Fountain Path](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#item-fountain-path)
 
 **P**
 * [Particle](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#particle)
 * [Particle Emitter](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#particle-emitter)
 * [Particle Line](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#particle-line)
+* [Particle Path](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#particle-path)
 
 **R**
 * [Replace Fill](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#replace-fill)
@@ -89,6 +92,7 @@
 
 **S**
 * [Shot At Angle](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#shotatangle)
+* [Smooth](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#smooth)
 * [Speed](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#speed)
 * [Start Up](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#startup)
 
@@ -602,3 +606,6 @@ If you get an error and your console is being spammed with errors, check the sho
 The frequency is used in the Fountain Line, Item Fountain Line and Particle Line effect. Normally a new entity or particle spawns every tick, but when the speed is very high an empty comes between two entities or particles. To fix that you can set the frequency. The frequency is how many entities/particles there should be every block. 
 This effect only activates when the speed is too big that the amount of entities or particles per block is lower than the frequency. 
 An example is when a particle line travels 10 blocks forward with a speed of 1 and a frequency of 5. The frequency will not be activated because the speed is 1 block per second which means that there will be 20 particles on one block and 20 is bigger than 5. If we change the speed to 10 then it'll travel with 10 blocks per second. Meaning that there should normally only spawn 2 particles on every block! This is where the frequency kicks in to spawn extra particles to fill in the gap.
+
+### Smooth
+If set to true, the path animation will play with smooth curves. If set to fall it will move from the first to the second, from the second to the third ect. without smooth curves.
