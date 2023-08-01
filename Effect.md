@@ -229,7 +229,8 @@ _You can also enable the Smooth parameter to let it make smooth curves._
 ```YAML
 '1':
   Type: FOUNTAIN_PATH
-  Path: 'world, 0, 0, 0; world, 3, 3, 3'
+  Path: 'world, 0, 0, 0; world, 3, 3, 3' 
+  # You can also use 'world, 0, 0, 0; 3, 3, 3' for example
   Velocity: 0, 0, 0
   Block: BLUE_STAINED_GLASS
   BlockData: []
@@ -299,6 +300,7 @@ _You can also enable the Smooth parameter to let it make smooth curves._
 '1':
   Type: ITEM_FOUNTAIN_PATH
   Path: 'world, 0, 0, 0; 3, 3, 3'
+  # You can also use 'world, 0, 0, 0; 3, 3, 3' for example
   Velocity: 0, 0, 0
   Material: BLUE_STAINED_GLASS
   CustomModelData: 0
@@ -392,6 +394,7 @@ _You can also enable the Smooth parameter to let it make smooth curves._
 '1':
   Type: PARTICLE_PATH
   Path: 'world, 0, 0, 0; 0, 0, 0'
+  # You can also use 'world, 0, 0, 0; 3, 3, 3' for example
   Particle: SMOKE_NORMAL
   Amount: 1
   Speed: 1
