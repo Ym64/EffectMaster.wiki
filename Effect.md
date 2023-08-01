@@ -212,6 +212,8 @@ _These will slowly move from one location to another._
   Delay: 0
 ```
 
+</details>
+
 ### Fountain Path
 _Spawns multiple falling blocks which you can change and randomize the velocity of._
 _These will move over a path which you can change the speed of._
