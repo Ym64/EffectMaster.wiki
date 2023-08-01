@@ -214,6 +214,7 @@ _These will slowly move from one location to another._
 
 </details>
 
+
 ### Fountain Path
 _Spawns multiple falling blocks which you can change and randomize the velocity of._
 _These will move over a path which you can change the speed of._
@@ -223,8 +224,8 @@ _You can also enable the Smooth parameter to let it make smooth curves._
 
 ```YAML
 '1':
-  Type: FOUNTAIN_LINE
-  Path: world, 0, 0, 0; world, 3, 3, 3
+  Type: FOUNTAIN_PATH
+  Path: 'world, 0, 0, 0; world, 3, 3, 3'
   Velocity: 0, 0, 0
   Block: BLUE_STAINED_GLASS
   BlockData: []
@@ -277,6 +278,31 @@ _These will slowly move from one location to another._
   Randomizer: 0
   Speed: 1
   Frequency: 5
+  Delay: 0
+```
+
+</details>
+
+
+### Item Fountain Path
+_Spawns multiple dropped items which you can change and randomize the velocity of._
+_These will move over a path which you can change the speed of._
+_You can also enable the Smooth parameter to let it make smooth curves._
+<details>
+<summary>YML Preset</summary>
+
+```YAML
+'1':
+  Type: ITEM_FOUNTAIN_PATH
+  Path: 'world, 0, 0, 0; 3, 3, 3'
+  Velocity: 0, 0, 0
+  Material: BLUE_STAINED_GLASS
+  CustomModelData: 0
+  Lifetime: 40
+  Randomizer: 0
+  Speed: 1
+  Frequency: 5
+  Smooth: true
   Delay: 0
 ```
 
@@ -345,6 +371,32 @@ _Makes a line of particles that goes from one position to another with a specifi
   dY: 0
   dZ: 0
   Force: false
+  Delay: 0
+```
+
+</details>
+
+
+### Particle Path
+_Makes a line of particles that goes from one position to another with a specific speed._
+_These will move over a path which you can change the speed of._
+_You can also enable the Smooth parameter to let it make smooth curves._
+<details>
+<summary>YML Preset</summary>
+
+```YAML
+'1':
+  Type: PARTICLE_PATH
+  Path: 'world, 0, 0, 0; 0, 0, 0'
+  Particle: SMOKE_NORMAL
+  Amount: 1
+  Speed: 1
+  Frequency: 5
+  dX: 0
+  dY: 0
+  dZ: 0
+  Force: false
+  Smooth: true
   Delay: 0
 ```
 
