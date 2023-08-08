@@ -43,6 +43,12 @@ This plugins contains some sub commands to modify and configure the plugin.
 Renaming the files in the server panel is easier though.
 * Permission: `effectmaster.command.rename`
 
+## Edit Command
+* `/em edit <category> <name> edit <effect id> <parameter> <value>` Edit a parameter of an effect. 
+* `/em edit <category> <name> create <effect type>` Add a new effect to a show.
+* `/em edit <category> <name> delete <effect id>` Delete a specific effect from a show.
+* Permission: `effectmaster.command.editor`
+
 ## Editor Command
 * `/em editor <category> <name>` This will open a new editor GUI for the show.
 * Permission: `effectmaster.command.editor`
