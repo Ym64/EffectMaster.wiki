@@ -128,6 +128,7 @@ _Spawns a redstone torch for the given amount of time on a specific location._
 
 ### Animatronic
 _Plays the given animatronic (requires [Animatronics](https://www.spigotmc.org/resources/animatronics-animate-armorstands-1-8-1-19-3.36518/))_
+[Youtube Tutorial](https://www.youtube.com/watch?v=qpusc-_lUCU)
 <details>
 <summary>YML Preset</summary>
 
@@ -143,6 +144,7 @@ _Plays the given animatronic (requires [Animatronics](https://www.spigotmc.org/r
 
 ### Animatronic Group
 _Basically the same as animatronic, but this plays a group_
+[Youtube Tutorial](https://www.youtube.com/watch?v=qBWIfcsz8Yw)
 <details>
 <summary>YML Preset</summary>
 
