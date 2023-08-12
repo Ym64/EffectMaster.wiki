@@ -108,6 +108,7 @@
 
 ### Activator
 _Spawns a redstone torch for the given amount of time on a specific location._
+[Youtube Tutorial](https://www.youtube.com/watch?v=rXolEe18ZQc)
 <details>
 <summary>YML Preset</summary>
 
