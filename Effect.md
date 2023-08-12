@@ -104,7 +104,10 @@
 * [Velocity](https://github.com/M64DiamondStar/EffectMaster/wiki/Effect#velocity)
 
 
+***
 
+
+# Types
 
 ### Activator
 _Spawns a redstone torch for the given amount of time on a specific location._
@@ -122,11 +125,6 @@ _Spawns a redstone torch for the given amount of time on a specific location._
 
 </details>
 
-
-***
-
-
-# Types
 
 ### Animatronic
 _Plays the given animatronic (requires [Animatronics](https://www.spigotmc.org/resources/animatronics-animate-armorstands-1-8-1-19-3.36518/))_
