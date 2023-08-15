@@ -160,6 +160,7 @@ _Basically the same as animatronic, but this plays a group_
 
 ### Falling Block
 _Spawns a falling block which you can change the velocity of._
+[Youtube Tutorial](https://youtu.be/nDk6b2ZV6wE)
 <details>
 <summary>YML Preset</summary>
 
@@ -179,6 +180,7 @@ _Spawns a falling block which you can change the velocity of._
 ### Fountain
 _Spawns multiple falling blocks which you can change and randomize the velocity of._
 _Extra note for the velocity: 1 doesn't mean 1 block, so don't use high values before you shoot blocks into space._
+[Youtube Tutorial](https://youtu.be/0s7TxjkW2nE)
 <details>
 <summary>YML Preset</summary>
 
@@ -200,6 +202,7 @@ _Extra note for the velocity: 1 doesn't mean 1 block, so don't use high values b
 ### Fountain Line
 _Spawns multiple falling blocks which you can change and randomize the velocity of._
 _These will slowly move from one location to another._
+[Youtube Tutorial](https://youtu.be/7DAIUcIgEjM)
 <details>
 <summary>YML Preset</summary>
 
@@ -494,6 +497,7 @@ _Summon a highly configurable firework rocket._
 
 ### Console Command
 _Send a command via the console._
+[Youtube Tutorial](https://youtu.be/BH6qy8Tp_Y0)
 <details>
 <summary>YML Preset</summary>
 
