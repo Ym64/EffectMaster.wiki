@@ -12,7 +12,7 @@
 ## For Developers
 * [API](https://github.com/M64DiamondStar/EffectMaster/wiki/API)
 
-## Support
+## Issues & Support
 * [Discord Support](https://discord.gg/Scv9afJwXp)
 * [Spigot Conversation](https://www.spigotmc.org/conversations/add?to=M64DiamondStar)
 * [Spigot Discussion](https://www.spigotmc.org/threads/effectmaster-create-beautiful-shows-in-your-server.584880/)
