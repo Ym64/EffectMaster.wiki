@@ -4,7 +4,7 @@
 
 If you want to learn how to use the plugin, head to [Getting Started!](https://github.com/M64DiamondStar/EffectMaster/wiki/Getting-Started!)
 
-Want to see some cool creations first? Check out the [Creations](https://github.com/M64DiamondStar/EffectMaster/wiki/Creations!)!
+Want to see some cool creations first? Check out the [Creations](https://github.com/M64DiamondStar/EffectMaster/wiki/Creations)!
 
 Download the plugin [here](https://www.spigotmc.org/resources/effectmaster-create-beautiful-shows-in-your-server.107260/)!
 
