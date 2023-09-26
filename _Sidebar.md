@@ -22,5 +22,6 @@
 * [Spigot Page](https://www.spigotmc.org/resources/effectmaster-create-beautiful-shows-in-your-server.107260/)
 
 ## Videos & Extras
+* [Creations](https://github.com/M64DiamondStar/EffectMaster/wiki/Creations)
 * [Visual Effects Showcase](https://youtu.be/S8sqNQKWcic)
 * [Dutch Tutorial by TheBelgiumGames](https://www.youtube.com/watch?v=JxIOOsx5-g8)
