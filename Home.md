@@ -1,3 +1,5 @@
+# A new wiki is in the making [here](https://wiki.m64.dev/effectmaster/effectmaster-home)!
+
 ![Wiki Banner](https://imgur.com/xp7vYoj.png)
 
 ***
