@@ -503,7 +503,7 @@ _Send a command via the console._
 
 ```YAML
 '1':
-  Type: REPLACE_FILL
+  Type: CONSOLE_COMMAND
   Command: 'say EffectMaster is cool!'
   Delay: 0
 ```
